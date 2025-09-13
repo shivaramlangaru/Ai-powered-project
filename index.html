@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Code Learning and Debugging Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>AI-Powered Code Learning and Debugging Assistant</h1>
+        <nav>
+            <button onclick="showSection('editor')">Code Editor</button>
+            <button onclick="showSection('analysis')">Code Analysis</button>
+            <button onclick="showSection('debugging')">Debugging</button>
+            <button onclick="showSection('exercises')">Exercises</button>
+            <button onclick="showSection('tutorials')">Tutorials</button>
+        </nav>
+    </header>
+    <main>
+        <section id="editor" class="section active">
+            <h2>Code Editor</h2>
+            <textarea id="codeInput" placeholder="Enter your code here..."></textarea>
+        </section>
+        <section id="analysis" class="section">
+            <h2>Code Analysis</h2>
+            <p>Enter code in the Code Editor and click Analyze to get an explanation.</p>
+            <button onclick="analyzeCode()">Analyze Code</button>
+            <div id="analysisResult"></div>
+        </section>
+        <section id="debugging" class="section">
+            <h2>Debugging</h2>
+            <p>Enter code in the Code Editor and click Debug to detect errors and get suggestions.</p>
+            <button onclick="debugCode()">Debug Code</button>
+            <div id="debugResult"></div>
+        </section>
+        <section id="exercises" class="section">
+            <h2>Programming Exercises</h2>
+            <select id="difficulty">
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+            </select>
+            <button onclick="generateExercise()">Generate Exercise</button>
+            <div id="exerciseResult"></div>
+        </section>
+        <section id="tutorials" class="section">
+            <h2>Interactive Tutorials</h2>
+            <select id="tutorialTopic">
+                <option value="variables">Variables and Data Types</option>
+                <option value="loops">Loops</option>
+                <option value="functions">Functions</option>
+                <option value="arrays">Arrays</option>
+            </select>
+            <button onclick="startTutorial()">Start Tutorial</button>
+            <div id="tutorialContent"></div>
+        </section>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
